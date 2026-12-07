@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diyar Yusupov | Information security student portfolio</title>
+<meta name="description" content="Portfolio of Diyar Yusupov, a first-year information security student in Almaty: course projects, skills and a contact form.">
+<link rel="canonical" href="https://didan01.github.io/portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Diyar Yusupov | Information security student portfolio">
+<meta property="og:description" content="Course projects, skills and contacts of a first-year information security student in Almaty.">
+<meta property="og:url" content="https://didan01.github.io/portfolio/">
+<meta property="og:image" content="https://didan01.github.io/portfolio/img/og.png">
+<meta property="og:image:alt" content="Diyar Yusupov, information security student, portfolio">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap bar">
+    <a class="name" href="#top">Diyar Yusupov</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="wrap hero" id="top">
+    <div>
+      <h1>Information security student building practical tools</h1>
+      <p class="lead">I am a first-year student at IITU in Almaty. I am looking for an internship and for small projects to learn on.</p>
+      <p class="actions"><a class="btn" href="#contact">Contact me</a><a class="btn alt" href="https://github.com/didan01">GitHub profile</a></p>
+    </div>
+    <img src="img/hero.webp" width="640" height="480" alt="Diagram of a small network: a laptop and a phone connect through a firewall to a server" fetchpriority="high">
+  </section>
+  <section class="band" id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article><img src="img/p1.webp" width="640" height="360" loading="lazy" alt="Grey wireframe of the first screen of this site"><h3>Portfolio site</h3><p>This page: wireframe in Figma, semantic HTML and CSS, dark theme, no tracking scripts.</p><a href="https://github.com/didan01/portfolio">Portfolio site code on GitHub</a></article>
+        <article><img src="img/p2.webp" width="640" height="360" loading="lazy" alt="Scheme: form, then table, then chart, then notification"><h3>Digital habits survey</h3><p>A Google Form with validation, linked to a table and a chart that updates by itself.</p><a href="https://github.com/didan01/portfolio/tree/main/lab10">Survey files on GitHub</a></article>
+        <article><img src="img/p3.webp" width="640" height="360" loading="lazy" alt="Folder tree of the course repository with lab09 and lab10"><h3>ICT course repository</h3><p>Results of the laboratory works of the ICT6001 course, one folder for each work.</p><a href="https://github.com/didan01/portfolio/tree/main">Course repository on GitHub</a></article>
+      </div>
+    </div>
+  </section>
+  <div class="wrap cols">
+    <section id="skills">
+      <h2>Skills</h2>
+      <p>What I am studying and practising now:</p>
+      <ul><li>Networks and Linux basics</li><li>Python basics</li><li>HTML and CSS</li><li>Office and cloud tools</li></ul>
+    </section>
+    <section id="about">
+      <h2>About</h2>
+      <p>I study information security at the International Information Technology University, group 2618 SIB. I like to understand how a service works before I trust it with data.</p>
+      <p>I am open to an internship, a student project or a hackathon team.</p>
+    </section>
+  </div>
+  <section class="band" id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <!-- Replace FORM_ID with the identifier of a Formspree form -->
+      <form action="https://formspree.io/f/FORM_ID" method="post">
+        <label for="n">Name</label><input id="n" name="name" autocomplete="name" maxlength="80" required>
+        <label for="e">E-mail</label><input id="e" name="email" type="email" autocomplete="email" maxlength="120" required>
+        <label for="m">Message</label><textarea id="m" name="message" rows="5" minlength="10" maxlength="2000" required></textarea>
+        <p class="trap" aria-hidden="true"><label for="w">Leave this field empty</label><input id="w" name="_gotcha" tabindex="-1" autocomplete="off"></p>
+        <p class="note" id="privacy">Your name, e-mail and message are used only to answer you. They are processed by the Formspree form service and deleted after 6 months. You can ask to have them deleted earlier.</p>
+        <label class="check"><input type="checkbox" name="consent" required> I agree to the processing of this data</label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Diyar Yusupov <a href="https://github.com/didan01">GitHub</a> <a href="#privacy">Privacy</a></div></footer>
+</body>
+</html>
